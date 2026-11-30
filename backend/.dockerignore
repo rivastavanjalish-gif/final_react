@@ -1,0 +1,10 @@
+node_modules
+dist
+.env*
+test-results
+tests
+coverage
+src/generated
+src/__tests__
+**/*.test.ts
+.pitchmate-*

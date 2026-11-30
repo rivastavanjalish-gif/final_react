@@ -1,0 +1,872 @@
+[
+  {
+    "route": "/forgot-password",
+    "width": 390,
+    "file": "public-forgot-password-390.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 768,
+    "file": "public-forgot-password-768.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 1280,
+    "file": "public-forgot-password-1280.png"
+  },
+  {
+    "route": "/login",
+    "width": 390,
+    "file": "public-login-390.png"
+  },
+  {
+    "route": "/login",
+    "width": 768,
+    "file": "public-login-768.png"
+  },
+  {
+    "route": "/login",
+    "width": 1280,
+    "file": "public-login-1280.png"
+  },
+  {
+    "route": "/register",
+    "width": 390,
+    "file": "public-register-390.png"
+  },
+  {
+    "route": "/register",
+    "width": 768,
+    "file": "public-register-768.png"
+  },
+  {
+    "route": "/register",
+    "width": 1280,
+    "file": "public-register-1280.png"
+  },
+  {
+    "route": "/register-owner",
+    "width": 390,
+    "file": "public-register-owner-390.png"
+  },
+  {
+    "route": "/register-owner",
+    "width": 768,
+    "file": "public-register-owner-768.png"
+  },
+  {
+    "route": "/register-owner",
+    "width": 1280,
+    "file": "public-register-owner-1280.png"
+  },
+  {
+    "route": "/resend-verification",
+    "width": 390,
+    "file": "public-resend-verification-390.png"
+  },
+  {
+    "route": "/resend-verification",
+    "width": 768,
+    "file": "public-resend-verification-768.png"
+  },
+  {
+    "route": "/resend-verification",
+    "width": 1280,
+    "file": "public-resend-verification-1280.png"
+  },
+  {
+    "route": "/reset-password",
+    "width": 390,
+    "file": "public-reset-password-390.png"
+  },
+  {
+    "route": "/reset-password",
+    "width": 768,
+    "file": "public-reset-password-768.png"
+  },
+  {
+    "route": "/reset-password",
+    "width": 1280,
+    "file": "public-reset-password-1280.png"
+  },
+  {
+    "route": "/verify-email",
+    "width": 390,
+    "file": "public-verify-email-390.png"
+  },
+  {
+    "route": "/verify-email",
+    "width": 768,
+    "file": "public-verify-email-768.png"
+  },
+  {
+    "route": "/verify-email",
+    "width": 1280,
+    "file": "public-verify-email-1280.png"
+  },
+  {
+    "route": "/cancellation-policy",
+    "width": 390,
+    "file": "public-cancellation-policy-390.png"
+  },
+  {
+    "route": "/cancellation-policy",
+    "width": 768,
+    "file": "public-cancellation-policy-768.png"
+  },
+  {
+    "route": "/cancellation-policy",
+    "width": 1280,
+    "file": "public-cancellation-policy-1280.png"
+  },
+  {
+    "route": "/contact",
+    "width": 390,
+    "file": "public-contact-390.png"
+  },
+  {
+    "route": "/contact",
+    "width": 768,
+    "file": "public-contact-768.png"
+  },
+  {
+    "route": "/contact",
+    "width": 1280,
+    "file": "public-contact-1280.png"
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "file": "public-home-390.png"
+  },
+  {
+    "route": "/",
+    "width": 768,
+    "file": "public-home-768.png"
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "file": "public-home-1280.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 390,
+    "file": "public-privacy-390.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 768,
+    "file": "public-privacy-768.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 1280,
+    "file": "public-privacy-1280.png"
+  },
+  {
+    "route": "/refund-policy",
+    "width": 390,
+    "file": "public-refund-policy-390.png"
+  },
+  {
+    "route": "/refund-policy",
+    "width": 768,
+    "file": "public-refund-policy-768.png"
+  },
+  {
+    "route": "/refund-policy",
+    "width": 1280,
+    "file": "public-refund-policy-1280.png"
+  },
+  {
+    "route": "/terms",
+    "width": 390,
+    "file": "public-terms-390.png"
+  },
+  {
+    "route": "/terms",
+    "width": 768,
+    "file": "public-terms-768.png"
+  },
+  {
+    "route": "/terms",
+    "width": 1280,
+    "file": "public-terms-1280.png"
+  },
+  {
+    "route": "/turfs/[slug]",
+    "width": 390,
+    "file": "public-turfs-slug-390.png"
+  },
+  {
+    "route": "/turfs/[slug]",
+    "width": 768,
+    "file": "public-turfs-slug-768.png"
+  },
+  {
+    "route": "/turfs/[slug]",
+    "width": 1280,
+    "file": "public-turfs-slug-1280.png"
+  },
+  {
+    "route": "/turfs/[slug]/reviews",
+    "width": 390,
+    "file": "public-turfs-slug-reviews-390.png"
+  },
+  {
+    "route": "/turfs/[slug]/reviews",
+    "width": 768,
+    "file": "public-turfs-slug-reviews-768.png"
+  },
+  {
+    "route": "/turfs/[slug]/reviews",
+    "width": 1280,
+    "file": "public-turfs-slug-reviews-1280.png"
+  },
+  {
+    "route": "/turfs",
+    "width": 390,
+    "file": "public-turfs-390.png"
+  },
+  {
+    "route": "/turfs",
+    "width": 768,
+    "file": "public-turfs-768.png"
+  },
+  {
+    "route": "/turfs",
+    "width": 1280,
+    "file": "public-turfs-1280.png"
+  },
+  {
+    "route": "/staff/invitation",
+    "width": 390,
+    "file": "public-staff-invitation-390.png"
+  },
+  {
+    "route": "/staff/invitation",
+    "width": 768,
+    "file": "public-staff-invitation-768.png"
+  },
+  {
+    "route": "/staff/invitation",
+    "width": 1280,
+    "file": "public-staff-invitation-1280.png"
+  },
+  {
+    "route": "/dashboard/bookings",
+    "width": 390,
+    "file": "customer-dashboard_bookings-390.png"
+  },
+  {
+    "route": "/dashboard/bookings",
+    "width": 768,
+    "file": "customer-dashboard_bookings-768.png"
+  },
+  {
+    "route": "/dashboard/bookings",
+    "width": 1280,
+    "file": "customer-dashboard_bookings-1280.png"
+  },
+  {
+    "route": "/dashboard/favorites",
+    "width": 390,
+    "file": "customer-dashboard_favorites-390.png"
+  },
+  {
+    "route": "/dashboard/favorites",
+    "width": 768,
+    "file": "customer-dashboard_favorites-768.png"
+  },
+  {
+    "route": "/dashboard/favorites",
+    "width": 1280,
+    "file": "customer-dashboard_favorites-1280.png"
+  },
+  {
+    "route": "/dashboard/notifications",
+    "width": 390,
+    "file": "customer-dashboard_notifications-390.png"
+  },
+  {
+    "route": "/dashboard/notifications",
+    "width": 768,
+    "file": "customer-dashboard_notifications-768.png"
+  },
+  {
+    "route": "/dashboard/notifications",
+    "width": 1280,
+    "file": "customer-dashboard_notifications-1280.png"
+  },
+  {
+    "route": "/dashboard",
+    "width": 390,
+    "file": "customer-dashboard-390.png"
+  },
+  {
+    "route": "/dashboard",
+    "width": 768,
+    "file": "customer-dashboard-768.png"
+  },
+  {
+    "route": "/dashboard",
+    "width": 1280,
+    "file": "customer-dashboard-1280.png"
+  },
+  {
+    "route": "/account",
+    "width": 390,
+    "error": "HTTP 200 /dashboard"
+  },
+  {
+    "route": "/account",
+    "width": 768,
+    "error": "HTTP 200 /dashboard"
+  },
+  {
+    "route": "/account",
+    "width": 1280,
+    "error": "HTTP 200 /dashboard"
+  },
+  {
+    "route": "/owner/analytics",
+    "width": 390,
+    "file": "owner-owner_analytics-390.png"
+  },
+  {
+    "route": "/owner/analytics",
+    "width": 768,
+    "file": "owner-owner_analytics-768.png"
+  },
+  {
+    "route": "/owner/analytics",
+    "width": 1280,
+    "file": "owner-owner_analytics-1280.png"
+  },
+  {
+    "route": "/owner/bookings",
+    "width": 390,
+    "file": "owner-owner_bookings-390.png"
+  },
+  {
+    "route": "/owner/bookings",
+    "width": 768,
+    "file": "owner-owner_bookings-768.png"
+  },
+  {
+    "route": "/owner/bookings",
+    "width": 1280,
+    "file": "owner-owner_bookings-1280.png"
+  },
+  {
+    "route": "/owner/calendar",
+    "width": 390,
+    "file": "owner-owner_calendar-390.png"
+  },
+  {
+    "route": "/owner/calendar",
+    "width": 768,
+    "file": "owner-owner_calendar-768.png"
+  },
+  {
+    "route": "/owner/calendar",
+    "width": 1280,
+    "file": "owner-owner_calendar-1280.png"
+  },
+  {
+    "route": "/owner/check-in",
+    "width": 390,
+    "file": "owner-owner_check-in-390.png"
+  },
+  {
+    "route": "/owner/check-in",
+    "width": 768,
+    "file": "owner-owner_check-in-768.png"
+  },
+  {
+    "route": "/owner/check-in",
+    "width": 1280,
+    "file": "owner-owner_check-in-1280.png"
+  },
+  {
+    "route": "/owner/coupons",
+    "width": 390,
+    "file": "owner-owner_coupons-390.png"
+  },
+  {
+    "route": "/owner/coupons",
+    "width": 768,
+    "file": "owner-owner_coupons-768.png"
+  },
+  {
+    "route": "/owner/coupons",
+    "width": 1280,
+    "file": "owner-owner_coupons-1280.png"
+  },
+  {
+    "route": "/owner/customers",
+    "width": 390,
+    "file": "owner-owner_customers-390.png"
+  },
+  {
+    "route": "/owner/customers",
+    "width": 768,
+    "file": "owner-owner_customers-768.png"
+  },
+  {
+    "route": "/owner/customers",
+    "width": 1280,
+    "file": "owner-owner_customers-1280.png"
+  },
+  {
+    "route": "/owner/dashboard",
+    "width": 390,
+    "file": "owner-owner_dashboard-390.png"
+  },
+  {
+    "route": "/owner/dashboard",
+    "width": 768,
+    "file": "owner-owner_dashboard-768.png"
+  },
+  {
+    "route": "/owner/dashboard",
+    "width": 1280,
+    "file": "owner-owner_dashboard-1280.png"
+  },
+  {
+    "route": "/owner/payments",
+    "width": 390,
+    "file": "owner-owner_payments-390.png"
+  },
+  {
+    "route": "/owner/payments",
+    "width": 768,
+    "file": "owner-owner_payments-768.png"
+  },
+  {
+    "route": "/owner/payments",
+    "width": 1280,
+    "file": "owner-owner_payments-1280.png"
+  },
+  {
+    "route": "/owner/policies",
+    "width": 390,
+    "file": "owner-owner_policies-390.png"
+  },
+  {
+    "route": "/owner/policies",
+    "width": 768,
+    "file": "owner-owner_policies-768.png"
+  },
+  {
+    "route": "/owner/policies",
+    "width": 1280,
+    "file": "owner-owner_policies-1280.png"
+  },
+  {
+    "route": "/owner/refunds",
+    "width": 390,
+    "file": "owner-owner_refunds-390.png"
+  },
+  {
+    "route": "/owner/refunds",
+    "width": 768,
+    "file": "owner-owner_refunds-768.png"
+  },
+  {
+    "route": "/owner/refunds",
+    "width": 1280,
+    "file": "owner-owner_refunds-1280.png"
+  },
+  {
+    "route": "/owner/reports",
+    "width": 390,
+    "file": "owner-owner_reports-390.png"
+  },
+  {
+    "route": "/owner/reports",
+    "width": 768,
+    "file": "owner-owner_reports-768.png"
+  },
+  {
+    "route": "/owner/reports",
+    "width": 1280,
+    "file": "owner-owner_reports-1280.png"
+  },
+  {
+    "route": "/owner/reviews",
+    "width": 390,
+    "file": "owner-owner_reviews-390.png"
+  },
+  {
+    "route": "/owner/reviews",
+    "width": 768,
+    "file": "owner-owner_reviews-768.png"
+  },
+  {
+    "route": "/owner/reviews",
+    "width": 1280,
+    "file": "owner-owner_reviews-1280.png"
+  },
+  {
+    "route": "/owner/staff",
+    "width": 390,
+    "file": "owner-owner_staff-390.png"
+  },
+  {
+    "route": "/owner/staff",
+    "width": 768,
+    "file": "owner-owner_staff-768.png"
+  },
+  {
+    "route": "/owner/staff",
+    "width": 1280,
+    "file": "owner-owner_staff-1280.png"
+  },
+  {
+    "route": "/owner/venues/[id]",
+    "width": 390,
+    "file": "owner-owner_venues_id-390.png"
+  },
+  {
+    "route": "/owner/venues/[id]",
+    "width": 768,
+    "file": "owner-owner_venues_id-768.png"
+  },
+  {
+    "route": "/owner/venues/[id]",
+    "width": 1280,
+    "file": "owner-owner_venues_id-1280.png"
+  },
+  {
+    "route": "/owner/venues/[id]/pitches/[pitchId]",
+    "width": 390,
+    "file": "owner-owner_venues_id_pitches_pitchId-390.png"
+  },
+  {
+    "route": "/owner/venues/[id]/pitches/[pitchId]",
+    "width": 768,
+    "file": "owner-owner_venues_id_pitches_pitchId-768.png"
+  },
+  {
+    "route": "/owner/venues/[id]/pitches/[pitchId]",
+    "width": 1280,
+    "file": "owner-owner_venues_id_pitches_pitchId-1280.png"
+  },
+  {
+    "route": "/owner/venues/[id]/preview",
+    "width": 390,
+    "file": "owner-owner_venues_id_preview-390.png"
+  },
+  {
+    "route": "/owner/venues/[id]/preview",
+    "width": 768,
+    "file": "owner-owner_venues_id_preview-768.png"
+  },
+  {
+    "route": "/owner/venues/[id]/preview",
+    "width": 1280,
+    "file": "owner-owner_venues_id_preview-1280.png"
+  },
+  {
+    "route": "/owner/venues/new",
+    "width": 390,
+    "file": "owner-owner_venues_new-390.png"
+  },
+  {
+    "route": "/owner/venues/new",
+    "width": 768,
+    "file": "owner-owner_venues_new-768.png"
+  },
+  {
+    "route": "/owner/venues/new",
+    "width": 1280,
+    "file": "owner-owner_venues_new-1280.png"
+  },
+  {
+    "route": "/owner/venues",
+    "width": 390,
+    "file": "owner-owner_venues-390.png"
+  },
+  {
+    "route": "/owner/venues",
+    "width": 768,
+    "file": "owner-owner_venues-768.png"
+  },
+  {
+    "route": "/owner/venues",
+    "width": 1280,
+    "file": "owner-owner_venues-1280.png"
+  },
+  {
+    "route": "/admin/audit-logs",
+    "width": 390,
+    "file": "admin-admin_audit-logs-390.png"
+  },
+  {
+    "route": "/admin/audit-logs",
+    "width": 768,
+    "file": "admin-admin_audit-logs-768.png"
+  },
+  {
+    "route": "/admin/audit-logs",
+    "width": 1280,
+    "file": "admin-admin_audit-logs-1280.png"
+  },
+  {
+    "route": "/admin/bookings",
+    "width": 390,
+    "file": "admin-admin_bookings-390.png"
+  },
+  {
+    "route": "/admin/bookings",
+    "width": 768,
+    "file": "admin-admin_bookings-768.png"
+  },
+  {
+    "route": "/admin/bookings",
+    "width": 1280,
+    "file": "admin-admin_bookings-1280.png"
+  },
+  {
+    "route": "/admin/coupons",
+    "width": 390,
+    "file": "admin-admin_coupons-390.png"
+  },
+  {
+    "route": "/admin/coupons",
+    "width": 768,
+    "file": "admin-admin_coupons-768.png"
+  },
+  {
+    "route": "/admin/coupons",
+    "width": 1280,
+    "file": "admin-admin_coupons-1280.png"
+  },
+  {
+    "route": "/admin/dashboard",
+    "width": 390,
+    "file": "admin-admin_dashboard-390.png"
+  },
+  {
+    "route": "/admin/dashboard",
+    "width": 768,
+    "file": "admin-admin_dashboard-768.png"
+  },
+  {
+    "route": "/admin/dashboard",
+    "width": 1280,
+    "file": "admin-admin_dashboard-1280.png"
+  },
+  {
+    "route": "/admin/owners",
+    "width": 390,
+    "file": "admin-admin_owners-390.png"
+  },
+  {
+    "route": "/admin/owners",
+    "width": 768,
+    "file": "admin-admin_owners-768.png"
+  },
+  {
+    "route": "/admin/owners",
+    "width": 1280,
+    "file": "admin-admin_owners-1280.png"
+  },
+  {
+    "route": "/admin/payments",
+    "width": 390,
+    "file": "admin-admin_payments-390.png"
+  },
+  {
+    "route": "/admin/payments",
+    "width": 768,
+    "file": "admin-admin_payments-768.png"
+  },
+  {
+    "route": "/admin/payments",
+    "width": 1280,
+    "file": "admin-admin_payments-1280.png"
+  },
+  {
+    "route": "/admin/refunds",
+    "width": 390,
+    "file": "admin-admin_refunds-390.png"
+  },
+  {
+    "route": "/admin/refunds",
+    "width": 768,
+    "file": "admin-admin_refunds-768.png"
+  },
+  {
+    "route": "/admin/refunds",
+    "width": 1280,
+    "file": "admin-admin_refunds-1280.png"
+  },
+  {
+    "route": "/admin/reports",
+    "width": 390,
+    "file": "admin-admin_reports-390.png"
+  },
+  {
+    "route": "/admin/reports",
+    "width": 768,
+    "file": "admin-admin_reports-768.png"
+  },
+  {
+    "route": "/admin/reports",
+    "width": 1280,
+    "file": "admin-admin_reports-1280.png"
+  },
+  {
+    "route": "/admin/reviews",
+    "width": 390,
+    "file": "admin-admin_reviews-390.png"
+  },
+  {
+    "route": "/admin/reviews",
+    "width": 768,
+    "file": "admin-admin_reviews-768.png"
+  },
+  {
+    "route": "/admin/reviews",
+    "width": 1280,
+    "file": "admin-admin_reviews-1280.png"
+  },
+  {
+    "route": "/admin/settings",
+    "width": 390,
+    "file": "admin-admin_settings-390.png"
+  },
+  {
+    "route": "/admin/settings",
+    "width": 768,
+    "file": "admin-admin_settings-768.png"
+  },
+  {
+    "route": "/admin/settings",
+    "width": 1280,
+    "file": "admin-admin_settings-1280.png"
+  },
+  {
+    "route": "/admin/system/integrity",
+    "width": 390,
+    "file": "admin-admin_system_integrity-390.png"
+  },
+  {
+    "route": "/admin/system/integrity",
+    "width": 768,
+    "file": "admin-admin_system_integrity-768.png"
+  },
+  {
+    "route": "/admin/system/integrity",
+    "width": 1280,
+    "file": "admin-admin_system_integrity-1280.png"
+  },
+  {
+    "route": "/admin/system",
+    "width": 390,
+    "file": "admin-admin_system-390.png"
+  },
+  {
+    "route": "/admin/system",
+    "width": 768,
+    "file": "admin-admin_system-768.png"
+  },
+  {
+    "route": "/admin/system",
+    "width": 1280,
+    "file": "admin-admin_system-1280.png"
+  },
+  {
+    "route": "/admin/users",
+    "width": 390,
+    "file": "admin-admin_users-390.png"
+  },
+  {
+    "route": "/admin/users",
+    "width": 768,
+    "file": "admin-admin_users-768.png"
+  },
+  {
+    "route": "/admin/users",
+    "width": 1280,
+    "file": "admin-admin_users-1280.png"
+  },
+  {
+    "route": "/admin/venues/[id]",
+    "width": 390,
+    "file": "admin-admin_venues_id-390.png"
+  },
+  {
+    "route": "/admin/venues/[id]",
+    "width": 768,
+    "file": "admin-admin_venues_id-768.png"
+  },
+  {
+    "route": "/admin/venues/[id]",
+    "width": 1280,
+    "file": "admin-admin_venues_id-1280.png"
+  },
+  {
+    "route": "/admin/venues",
+    "width": 390,
+    "file": "admin-admin_venues-390.png"
+  },
+  {
+    "route": "/admin/venues",
+    "width": 768,
+    "file": "admin-admin_venues-768.png"
+  },
+  {
+    "route": "/admin/venues",
+    "width": 1280,
+    "file": "admin-admin_venues-1280.png"
+  },
+  {
+    "route": "/bookings/[bookingId]/confirmation",
+    "width": 390,
+    "file": "customer-bookings_bookingId_confirmation-390.png"
+  },
+  {
+    "route": "/bookings/[bookingId]/confirmation",
+    "width": 768,
+    "file": "customer-bookings_bookingId_confirmation-768.png"
+  },
+  {
+    "route": "/bookings/[bookingId]/confirmation",
+    "width": 1280,
+    "file": "customer-bookings_bookingId_confirmation-1280.png"
+  },
+  {
+    "route": "/bookings/[bookingId]",
+    "width": 390,
+    "file": "customer-bookings_bookingId-390.png"
+  },
+  {
+    "route": "/bookings/[bookingId]",
+    "width": 768,
+    "file": "customer-bookings_bookingId-768.png"
+  },
+  {
+    "route": "/bookings/[bookingId]",
+    "width": 1280,
+    "file": "customer-bookings_bookingId-1280.png"
+  },
+  {
+    "route": "/checkout/[bookingId]",
+    "width": 390,
+    "file": "customer-checkout_bookingId-390.png"
+  },
+  {
+    "route": "/checkout/[bookingId]",
+    "width": 768,
+    "file": "customer-checkout_bookingId-768.png"
+  },
+  {
+    "route": "/checkout/[bookingId]",
+    "width": 1280,
+    "file": "customer-checkout_bookingId-1280.png"
+  }
+]

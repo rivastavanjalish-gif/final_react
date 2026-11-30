@@ -1,0 +1,37 @@
+import {bookingPageGet} from "./http";
+import { Router } from "express";
+import {webHandler} from "@/shared/http/web-handler";
+import { bookingPost as bookingsPOST, bookingsGet as bookingsGET } from "@/modules/bookings/http";
+import { quotePost as bookingsQuotePOST } from "@/modules/bookings/http";
+import { bookingGet as bookingsIdGET, bookingPatch as bookingsIdPATCH } from "@/modules/bookings/http";
+import { calendarGet as bookingsIdCalendarGET } from "@/modules/bookings/http";
+import { customerCancel as bookingsIdCancelPOST } from "@/modules/operations/http";
+import { customerCancelQuote as bookingsIdCancellationQuotePOST } from "@/modules/operations/http";
+import { tokenGet as bookingsIdCheckInTokenGET } from "@/modules/operations/http";
+import { receiptGet as bookingsIdReceiptGET } from "@/modules/bookings/http";
+import { customerRefunds as bookingsIdRefundsGET } from "@/modules/operations/http";
+import { releasePost as bookingsIdReleasePOST } from "@/modules/bookings/http";
+import { customerReschedule as bookingsIdReschedulePOST } from "@/modules/operations/http";
+import { customerRescheduleQuote as bookingsIdRescheduleQuotePOST } from "@/modules/operations/http";
+import { reviewPost as bookingsIdReviewPOST } from "@/modules/operations/http";
+import { bookingStatusGet as bookingsIdStatusGET } from "@/modules/bookings/http";
+
+export const bookingsRoutes = Router();
+bookingsRoutes.get("/api/bookings",webHandler(bookingsGET));
+bookingsRoutes.post("/api/bookings",webHandler(bookingsPOST));
+bookingsRoutes.post("/api/bookings/quote",webHandler(bookingsQuotePOST));
+bookingsRoutes.get("/api/bookings/:id",webHandler(bookingsIdGET));
+bookingsRoutes.patch("/api/bookings/:id",webHandler(bookingsIdPATCH));
+bookingsRoutes.get("/api/bookings/:id/calendar",webHandler(bookingsIdCalendarGET));
+bookingsRoutes.post("/api/bookings/:id/cancel",webHandler(bookingsIdCancelPOST));
+bookingsRoutes.post("/api/bookings/:id/cancellation-quote",webHandler(bookingsIdCancellationQuotePOST));
+bookingsRoutes.get("/api/bookings/:id/check-in-token",webHandler(bookingsIdCheckInTokenGET));
+bookingsRoutes.get("/api/bookings/:id/receipt",webHandler(bookingsIdReceiptGET));
+bookingsRoutes.get("/api/bookings/:id/refunds",webHandler(bookingsIdRefundsGET));
+bookingsRoutes.post("/api/bookings/:id/release",webHandler(bookingsIdReleasePOST));
+bookingsRoutes.post("/api/bookings/:id/reschedule",webHandler(bookingsIdReschedulePOST));
+bookingsRoutes.post("/api/bookings/:id/reschedule-quote",webHandler(bookingsIdRescheduleQuotePOST));
+bookingsRoutes.post("/api/bookings/:id/review",webHandler(bookingsIdReviewPOST));
+bookingsRoutes.get("/api/bookings/:id/status",webHandler(bookingsIdStatusGET));
+
+bookingsRoutes.get("/api/booking-pages/:id", webHandler(bookingPageGet));

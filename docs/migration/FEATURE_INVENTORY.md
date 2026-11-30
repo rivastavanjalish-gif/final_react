@@ -1,0 +1,30 @@
+# Existing domain modules
+
+- **addons** — http.ts, service.ts
+- **admin** — http.ts, operations.ts, venue-review.ts
+- **amenities** — service.ts
+- **auth** — crypto.ts, email.ts, http.ts, oauth.ts, rate-limit.ts, repository.ts, schemas.ts, service.ts
+- **availability** — generate.ts, service.ts
+- **bookings** — booking.repository.ts, booking.service.ts, booking.state-machine.ts, booking.validation.ts, http.ts, settings.ts
+- **cancellations** — policy.ts, service.ts
+- **checkout** — page.service.ts
+- **coupons** — code.ts, service.ts
+- **favorites** — http.ts, service.ts
+- **finance** — analytics.ts, ledger.ts, operations.ts, refunds.ts, reports.ts
+- **inventory** — slot-lock.service.ts, slot-release.service.ts
+- **jobs** — http.ts, service.ts
+- **media** — service.ts, storage.ts, validation.ts
+- **notifications** — http.ts, service.ts
+- **operations** — bookings.ts, customers.ts, http.ts, maintenance.ts, page.ts, queries.ts
+- **payments** — http.ts, payment.provider.ts, payment.service.ts, razorpay.provider.ts, refund.service.ts, signatures.ts, webhook.service.ts
+- **permissions** — operations.ts
+- **pitches** — service.ts, validation.ts
+- **pricing** — pricing.calculator.ts, pricing.service.ts, resolve.ts, validation.ts
+- **receipts** — service.ts
+- **rescheduling** — service.ts
+- **reviews** — service.ts
+- **schedules** — time.ts, validation.ts
+- **staff** — service.ts
+- **system** — admin-http.ts, health.ts, integrity.ts, jobs.ts, status.ts
+- **users** — admin-repository.ts, repository.ts, schemas.ts, service.ts
+- **venues** — http.ts, management-pages.ts, owner-http.ts, public-http.ts, public-view.ts, settings.ts, venue.repository.ts, venue.service.ts, venue.types.ts, venue.validation.ts
