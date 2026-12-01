@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://pitchmate-backend-71tn.onrender.com/api/$1"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "https://pitchmate-backend-71tn.onrender.com/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://pitchmate-backend-71tn.onrender.com/sitemap.xml"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
